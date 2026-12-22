@@ -1,0 +1,53 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"lapack/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "eigen_lapack_static::@cb7687da7aeb5293e30b"
+		},
+		{
+			"id" : "eigen_lapack::@cb7687da7aeb5293e30b"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "ALL_BUILD::@cb7687da7aeb5293e30b",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"orderDependencies" : 
+	[
+		{
+			"id" : "eigen_lapack_static::@cb7687da7aeb5293e30b"
+		},
+		{
+			"id" : "eigen_lapack::@cb7687da7aeb5293e30b"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "lapack",
+		"source" : "lapack"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

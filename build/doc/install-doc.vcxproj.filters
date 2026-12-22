@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\CMakeFiles\2c5e680d4445148fabad16ea0995828e\install-doc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\CMakeFiles\install-doc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{88FC24EB-10A8-30CD-A08F-C6454D21A9CC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

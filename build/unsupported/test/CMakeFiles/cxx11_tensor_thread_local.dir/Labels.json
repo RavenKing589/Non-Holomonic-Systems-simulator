@@ -1,0 +1,16 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1/unsupported/test/cxx11_tensor_thread_local.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"BuildUnsupported"
+		],
+		"name" : "cxx11_tensor_thread_local"
+	}
+}

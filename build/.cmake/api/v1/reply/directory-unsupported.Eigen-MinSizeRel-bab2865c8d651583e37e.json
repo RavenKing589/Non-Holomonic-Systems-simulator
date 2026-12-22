@@ -1,0 +1,83 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"unsupported/Eigen/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 24,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 29,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Devel",
+			"destination" : "include/eigen3/unsupported/Eigen",
+			"paths" : 
+			[
+				"unsupported/Eigen/AdolcForward",
+				"unsupported/Eigen/AlignedVector3",
+				"unsupported/Eigen/ArpackSupport",
+				"unsupported/Eigen/AutoDiff",
+				"unsupported/Eigen/BVH",
+				"unsupported/Eigen/EulerAngles",
+				"unsupported/Eigen/FFT",
+				"unsupported/Eigen/IterativeSolvers",
+				"unsupported/Eigen/KroneckerProduct",
+				"unsupported/Eigen/LevenbergMarquardt",
+				"unsupported/Eigen/MatrixFunctions",
+				"unsupported/Eigen/MPRealSupport",
+				"unsupported/Eigen/NNLS",
+				"unsupported/Eigen/NonLinearOptimization",
+				"unsupported/Eigen/NumericalDiff",
+				"unsupported/Eigen/OpenGLSupport",
+				"unsupported/Eigen/Polynomials",
+				"unsupported/Eigen/SparseExtra",
+				"unsupported/Eigen/SpecialFunctions",
+				"unsupported/Eigen/Splines"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Devel",
+			"destination" : "include/eigen3/unsupported/Eigen",
+			"paths" : 
+			[
+				"unsupported/Eigen/src"
+			],
+			"type" : "directory"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "unsupported/Eigen",
+		"source" : "unsupported/Eigen"
+	}
+}

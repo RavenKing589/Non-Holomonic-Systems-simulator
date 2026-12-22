@@ -1,0 +1,16 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1/test/mapstride.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"BuildOfficial"
+		],
+		"name" : "mapstride_3"
+	}
+}

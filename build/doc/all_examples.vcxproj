@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{1E266A62-B934-33F0-8AA0-DC48631D12BB}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>all_examples</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1/doc/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1" "-BC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build" --check-stamp-file "C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build/doc/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\Doxyfile.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_footer.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_header.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_layout.xml.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\unsupported\doc\eigendoxy_layout.xml.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1/doc/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1" "-BC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build" --check-stamp-file "C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build/doc/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\Doxyfile.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_footer.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_header.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_layout.xml.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\unsupported\doc\eigendoxy_layout.xml.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1/doc/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1" "-BC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build" --check-stamp-file "C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build/doc/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\Doxyfile.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_footer.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_header.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_layout.xml.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\unsupported\doc\eigendoxy_layout.xml.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1/doc/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/eigen-5.0.1" "-BC:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build" --check-stamp-file "C:/Users/Raven/Documents/C++ File Directory/Non-Holomonic Systems simulator/build/doc/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\Doxyfile.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_footer.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_header.html.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\doc\eigendoxy_layout.xml.in;C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\eigen-5.0.1\unsupported\doc\eigendoxy_layout.xml.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\ZERO_CHECK.vcxproj">
+      <Project>{E43455FB-5841-3593-8463-78C0780EF48F}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\CustomizingEigen_Inheritance.vcxproj">
+      <Project>{6A9D3FCF-346A-3EA5-96B8-773A4B157F05}</Project>
+      <Name>CustomizingEigen_Inheritance</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Cwise_erf.vcxproj">
+      <Project>{6B4437C9-25B7-313D-846C-A90BBDDB383E}</Project>
+      <Name>Cwise_erf</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Cwise_erfc.vcxproj">
+      <Project>{93710983-9F8D-3406-8807-2E51815787FB}</Project>
+      <Name>Cwise_erfc</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Cwise_lgamma.vcxproj">
+      <Project>{E3B1E246-8F72-3D53-BCAA-3D28CA25F4DA}</Project>
+      <Name>Cwise_lgamma</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\DenseBase_middleCols_int.vcxproj">
+      <Project>{71F4CBD8-DE77-33F3-955A-B9886F0654C1}</Project>
+      <Name>DenseBase_middleCols_int</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\DenseBase_middleRows_int.vcxproj">
+      <Project>{B96CB866-17B8-35C5-91B5-27761C271DAA}</Project>
+      <Name>DenseBase_middleRows_int</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\DenseBase_template_int_middleCols.vcxproj">
+      <Project>{40AF28DA-DBBC-3047-A39B-3E937F9B6EE8}</Project>
+      <Name>DenseBase_template_int_middleCols</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\DenseBase_template_int_middleRows.vcxproj">
+      <Project>{7FCEEE5C-A36B-344B-9115-1DC6530AE674}</Project>
+      <Name>DenseBase_template_int_middleRows</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\QuickStart_example.vcxproj">
+      <Project>{0B6F491E-CCA3-31B3-9BFA-59B41646A4B5}</Project>
+      <Name>QuickStart_example</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\QuickStart_example2_dynamic.vcxproj">
+      <Project>{B4F7DAB0-1FE0-35B2-9DD6-F40FC45F079D}</Project>
+      <Name>QuickStart_example2_dynamic</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\QuickStart_example2_fixed.vcxproj">
+      <Project>{2D3F04DC-D9F7-315A-8F14-9030AD566B30}</Project>
+      <Name>QuickStart_example2_fixed</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TemplateKeyword_flexible.vcxproj">
+      <Project>{7DB4C52D-D9CF-3C7C-9E63-016B0216AEAC}</Project>
+      <Name>TemplateKeyword_flexible</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TemplateKeyword_simple.vcxproj">
+      <Project>{E2ED620D-037C-3094-9CEC-83D5E532F1B8}</Project>
+      <Name>TemplateKeyword_simple</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialInplaceLU.vcxproj">
+      <Project>{C93ED742-1494-39FA-8F5C-8DDB8B2CF1B4}</Project>
+      <Name>TutorialInplaceLU</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgComputeTwice.vcxproj">
+      <Project>{93045BF2-0B26-3B10-B7D3-2BDA29C7ED1F}</Project>
+      <Name>TutorialLinAlgComputeTwice</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgExComputeSolveError.vcxproj">
+      <Project>{5C72CF11-BBE3-3C32-A5F7-9BF290A84F09}</Project>
+      <Name>TutorialLinAlgExComputeSolveError</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgExSolveColPivHouseholderQR.vcxproj">
+      <Project>{CFFD0FD9-B07E-3061-84D8-12E5539AC135}</Project>
+      <Name>TutorialLinAlgExSolveColPivHouseholderQR</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgExSolveLDLT.vcxproj">
+      <Project>{DE442A17-85E8-386A-B6C0-0473AB2AF4D3}</Project>
+      <Name>TutorialLinAlgExSolveLDLT</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgInverseDeterminant.vcxproj">
+      <Project>{B7D6A28B-4A18-356A-A003-97A00594DF73}</Project>
+      <Name>TutorialLinAlgInverseDeterminant</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgRankRevealing.vcxproj">
+      <Project>{DE0278BF-24BF-391E-AEDA-1C2334509ADC}</Project>
+      <Name>TutorialLinAlgRankRevealing</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgSVDSolve.vcxproj">
+      <Project>{C9045C26-073E-3DB4-9D9F-32BDE9A33D57}</Project>
+      <Name>TutorialLinAlgSVDSolve</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgSelfAdjointEigenSolver.vcxproj">
+      <Project>{DDAD0B1A-55A5-3BCC-BC65-FB1C51B550FD}</Project>
+      <Name>TutorialLinAlgSelfAdjointEigenSolver</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\TutorialLinAlgSetThreshold.vcxproj">
+      <Project>{6EAE1B8F-0259-3536-8B8A-F734DEFAE850}</Project>
+      <Name>TutorialLinAlgSetThreshold</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ArrayClass_accessors.vcxproj">
+      <Project>{3E8992F4-29D4-318D-919A-24AC44D41EC1}</Project>
+      <Name>Tutorial_ArrayClass_accessors</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ArrayClass_addition.vcxproj">
+      <Project>{D024EBE5-F1BA-3FC4-ACC3-0BC343628EA5}</Project>
+      <Name>Tutorial_ArrayClass_addition</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ArrayClass_cwise_other.vcxproj">
+      <Project>{5DFCD1AE-BE73-3C5A-823D-5F8ECBE06E09}</Project>
+      <Name>Tutorial_ArrayClass_cwise_other</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ArrayClass_interop.vcxproj">
+      <Project>{60BF3C10-866D-3332-B2DE-6BA38573DB8D}</Project>
+      <Name>Tutorial_ArrayClass_interop</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ArrayClass_interop_matrix.vcxproj">
+      <Project>{D7AEC8A8-92F6-371D-8645-CD0F4E9DDFB8}</Project>
+      <Name>Tutorial_ArrayClass_interop_matrix</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ArrayClass_mult.vcxproj">
+      <Project>{E81DC338-3013-33CD-A460-1E5D9634D77F}</Project>
+      <Name>Tutorial_ArrayClass_mult</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_BlockOperations_block_assignment.vcxproj">
+      <Project>{E8739ADD-E979-316D-A35D-A6445615189E}</Project>
+      <Name>Tutorial_BlockOperations_block_assignment</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_BlockOperations_colrow.vcxproj">
+      <Project>{A3ABC0DA-3383-3F79-9276-00FBDFFE723A}</Project>
+      <Name>Tutorial_BlockOperations_colrow</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_BlockOperations_corner.vcxproj">
+      <Project>{D655CD8A-19D8-3E1E-B36E-0CB6A64446F3}</Project>
+      <Name>Tutorial_BlockOperations_corner</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_BlockOperations_print_block.vcxproj">
+      <Project>{DE3E16DE-BBAE-328F-B88C-5035309D170D}</Project>
+      <Name>Tutorial_BlockOperations_print_block</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_BlockOperations_vector.vcxproj">
+      <Project>{A6E234B1-CFAA-3A25-AD51-A08D1C3B160F}</Project>
+      <Name>Tutorial_BlockOperations_vector</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_PartialLU_solve.vcxproj">
+      <Project>{A9A84ECD-5969-327D-BD3F-DB0166BAFEFD}</Project>
+      <Name>Tutorial_PartialLU_solve</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_broadcast_1nn.vcxproj">
+      <Project>{9C109CC4-F342-3639-B97D-DEA5C072D185}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_broadcast_1nn</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_broadcast_simple.vcxproj">
+      <Project>{FFAA6DFE-1BF3-3964-9303-8822CD6E51F6}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_broadcast_simple</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_broadcast_simple_rowwise.vcxproj">
+      <Project>{5D0254D1-EA8D-3846-9461-5001ACBA7A49}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_broadcast_simple_rowwise</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_colwise.vcxproj">
+      <Project>{4E345BB8-BFDA-39FF-86C3-1CC6AFDAE62D}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_colwise</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_maxnorm.vcxproj">
+      <Project>{3BE90855-3126-3FA3-9F34-3D6B0541010D}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_maxnorm</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_reductions_bool.vcxproj">
+      <Project>{B08599AD-0CFA-3429-A748-31904B020EF5}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_reductions_bool</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_reductions_norm.vcxproj">
+      <Project>{CFFC56E2-8D27-38DF-A021-E3A9E76AB8AE}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_reductions_norm</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_reductions_operatornorm.vcxproj">
+      <Project>{F0BBEF30-9B19-32EB-8961-773E118E8824}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_reductions_operatornorm</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_rowwise.vcxproj">
+      <Project>{C948D813-4E12-3837-9C68-B2243B6B6437}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_rowwise</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_ReductionsVisitorsBroadcasting_visitors.vcxproj">
+      <Project>{8A778C35-101A-3C65-9EF2-CC9970BEA809}</Project>
+      <Name>Tutorial_ReductionsVisitorsBroadcasting_visitors</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_simple_example_dynamic_size.vcxproj">
+      <Project>{901C7012-A5AD-368E-BB01-219696D4305C}</Project>
+      <Name>Tutorial_simple_example_dynamic_size</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\Tutorial_simple_example_fixed_size.vcxproj">
+      <Project>{66C20CD8-4559-36CF-A370-E4363FE17AC6}</Project>
+      <Name>Tutorial_simple_example_fixed_size</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_Block.vcxproj">
+      <Project>{A281D2F1-E40A-3D3C-A8DC-5DBB1A859215}</Project>
+      <Name>class_Block</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_CwiseBinaryOp.vcxproj">
+      <Project>{5481BA3D-92A1-32F5-9826-B01A30025EB5}</Project>
+      <Name>class_CwiseBinaryOp</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_CwiseUnaryOp.vcxproj">
+      <Project>{9936049D-E900-3B13-8B76-605A6AC75191}</Project>
+      <Name>class_CwiseUnaryOp</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_CwiseUnaryOp_ptrfun.vcxproj">
+      <Project>{1D7D3681-2A49-3598-B7F0-6CAB899D3889}</Project>
+      <Name>class_CwiseUnaryOp_ptrfun</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_FixedBlock.vcxproj">
+      <Project>{34438BFE-4214-341E-B63E-C6B778E7D96E}</Project>
+      <Name>class_FixedBlock</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_FixedReshaped.vcxproj">
+      <Project>{9D6EB4E5-46DE-3F42-9735-6A3342A34F01}</Project>
+      <Name>class_FixedReshaped</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_FixedVectorBlock.vcxproj">
+      <Project>{44B68924-B8E3-319A-B304-6B4FC438D49B}</Project>
+      <Name>class_FixedVectorBlock</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_Reshaped.vcxproj">
+      <Project>{47436911-3DDC-31E0-A25B-9A4CEFDE9F1E}</Project>
+      <Name>class_Reshaped</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\class_VectorBlock.vcxproj">
+      <Project>{C6798311-D2DE-3DD7-B1D2-040207F75364}</Project>
+      <Name>class_VectorBlock</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\function_taking_eigenbase.vcxproj">
+      <Project>{6ADF6F17-DCA5-3606-8CFD-9209273CE6EB}</Project>
+      <Name>function_taking_eigenbase</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\function_taking_ref.vcxproj">
+      <Project>{A1266B79-B0B1-3C25-85BC-7FA7374434A8}</Project>
+      <Name>function_taking_ref</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\make_circulant.vcxproj">
+      <Project>{2FEDBD61-81C4-3F31-9017-AEFF63686DF1}</Project>
+      <Name>make_circulant</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\make_circulant2.vcxproj">
+      <Project>{E1E695B3-BDDB-38F7-A044-4326FC64B302}</Project>
+      <Name>make_circulant2</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\matrixfree_cg.vcxproj">
+      <Project>{375BEB01-97D5-3296-A719-825FB20C57C4}</Project>
+      <Name>matrixfree_cg</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\nullary_indexing.vcxproj">
+      <Project>{EA642A79-9FF4-3053-8866-7751759AEC3D}</Project>
+      <Name>nullary_indexing</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\special_examples\random_cpp11.vcxproj">
+      <Project>{2448EB24-DA49-39DD-A852-B66677C8275F}</Project>
+      <Name>random_cpp11</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_arithmetic_add_sub.vcxproj">
+      <Project>{F3946622-8F61-3112-B937-77605484BE8F}</Project>
+      <Name>tut_arithmetic_add_sub</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_arithmetic_dot_cross.vcxproj">
+      <Project>{7B33BA3E-20FB-39FA-99CC-B664CDFB051B}</Project>
+      <Name>tut_arithmetic_dot_cross</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_arithmetic_matrix_mul.vcxproj">
+      <Project>{541BB938-5724-3556-9DA9-8C0C4D9D575D}</Project>
+      <Name>tut_arithmetic_matrix_mul</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_arithmetic_redux_basic.vcxproj">
+      <Project>{48EE5828-13BD-3E02-9D2F-9F6D4AD3DE9B}</Project>
+      <Name>tut_arithmetic_redux_basic</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_arithmetic_scalar_mul_div.vcxproj">
+      <Project>{3F6739EE-924B-3C82-9114-003D81C911D4}</Project>
+      <Name>tut_arithmetic_scalar_mul_div</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_matrix_coefficient_accessors.vcxproj">
+      <Project>{5654A6D5-A5D4-3981-980B-6E4339458B19}</Project>
+      <Name>tut_matrix_coefficient_accessors</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_matrix_resize.vcxproj">
+      <Project>{86A2CA9F-69F2-342E-B9D4-2BC288F1F8DE}</Project>
+      <Name>tut_matrix_resize</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\doc\examples\tut_matrix_resize_fixed_size.vcxproj">
+      <Project>{FDD1CB7E-1BA5-3076-B838-3195ED8EEE06}</Project>
+      <Name>tut_matrix_resize_fixed_size</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

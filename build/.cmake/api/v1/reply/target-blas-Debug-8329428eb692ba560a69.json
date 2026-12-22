@@ -1,0 +1,78 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"blas/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 33,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "eigen_blas::@934c8b13112e776fabad"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "eigen_blas_static::@934c8b13112e776fabad"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "blas::@934c8b13112e776fabad",
+	"name" : "blas",
+	"orderDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "eigen_blas::@934c8b13112e776fabad"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "eigen_blas_static::@934c8b13112e776fabad"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "blas",
+		"source" : "blas"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

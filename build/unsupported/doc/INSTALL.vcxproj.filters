@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Raven\Documents\C++ File Directory\Non-Holomonic Systems simulator\build\CMakeFiles\04fc992da61d99538badb42006bb386c\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{88FC24EB-10A8-30CD-A08F-C6454D21A9CC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

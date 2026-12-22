@@ -1,0 +1,81 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"blas/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"blas/Debug/eigen_blas_static.lib"
+			],
+			"targetId" : "eigen_blas_static::@934c8b13112e776fabad",
+			"targetIndex" : 803,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"blas/Debug/eigen_blas.lib"
+			],
+			"targetId" : "eigen_blas::@934c8b13112e776fabad",
+			"targetIndex" : 802,
+			"targetIsImportLibrary" : true,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "bin",
+			"paths" : 
+			[
+				"blas/Debug/eigen_blas.dll"
+			],
+			"targetId" : "eigen_blas::@934c8b13112e776fabad",
+			"targetIndex" : 802,
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "blas",
+		"source" : "blas"
+	}
+}

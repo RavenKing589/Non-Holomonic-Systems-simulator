@@ -1,0 +1,81 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"lapack/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 123,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 123,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"lapack/Release/eigen_lapack_static.lib"
+			],
+			"targetId" : "eigen_lapack_static::@cb7687da7aeb5293e30b",
+			"targetIndex" : 805,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"lapack/Release/eigen_lapack.lib"
+			],
+			"targetId" : "eigen_lapack::@cb7687da7aeb5293e30b",
+			"targetIndex" : 804,
+			"targetIsImportLibrary" : true,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "bin",
+			"paths" : 
+			[
+				"lapack/Release/eigen_lapack.dll"
+			],
+			"targetId" : "eigen_lapack::@cb7687da7aeb5293e30b",
+			"targetIndex" : 804,
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "lapack",
+		"source" : "lapack"
+	}
+}

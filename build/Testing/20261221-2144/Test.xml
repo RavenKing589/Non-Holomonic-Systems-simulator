@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="windows-10.0.26300-19.44.35214.0-sse2-64bit"
+	BuildStamp="20261221-2144-Experimental"
+	Name="desktop-s0a6g6r"
+	Generator="ctest-4.2.0"
+	CompilerName="C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe"
+	CompilerVersion="19.44.35214.0"
+	OSName="Windows"
+	Hostname="DESKTOP-S0A6G6R"
+	OSRelease="10.0.26300"
+	OSVersion="Windows 10"
+	OSPlatform="AMD64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="15"
+	ModelID="1"
+	ModelName="AMD Ryzen 7 5800X 8-Core Processor"
+	ProcessorCacheSize="64"
+	NumberOfLogicalCPU="16"
+	NumberOfPhysicalCPU="8"
+	TotalVirtualMemory="50101"
+	TotalPhysicalMemory="32693"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="3801"
+	>
+	<Testing>
+		<StartDateTime>Dec 21 16:56 Mountain Standard Time</StartDateTime>
+		<StartTestTime>1797897403</StartTestTime>
+		<TestList/>
+		<EndDateTime>Dec 21 16:56 Mountain Standard Time</EndDateTime>
+		<EndTestTime>1797897403</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
